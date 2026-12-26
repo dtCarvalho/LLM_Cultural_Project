@@ -29,3 +29,8 @@ python score.py --key dev/dev_key.json --mcq mcq_prediction.tsv --saq saq_predic
 The dev split is optional. If you make your own split, keep all versions of a question (same ID) on the same side.
 
 Write SAQ answers in English. Scoring ignores case, punctuation and a leading "the", "a" or "an", but a synonym of a listed answer counts as wrong.
+
+overleaf: https://tex.zih.tu-dresden.de/project/6b2f18c6f0b231d4cd04f5e2
+codebench: https://www.codabench.org/competitions/18635/#/participate-tab
+hpc: https://hpc-projects.zih.tu-dresden.de/managers/Members/addToProject/d904a71c173a4341305d682d075c138a45cef561ff6dbb%E2%80%A6
+kaggle: https://www.kaggle.com/
